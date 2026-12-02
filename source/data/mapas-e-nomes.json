@@ -1,0 +1,532 @@
+{
+  "maps": {
+    "canalgrande_bounty": {
+      "map": "Canal Grande",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": false
+    },
+    "dryseason_bounty": {
+      "map": "Dry Season",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": true
+    },
+    "excel_bounty": {
+      "map": "Excel",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": false
+    },
+    "hideout_bounty": {
+      "map": "Hideout",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": true
+    },
+    "infinitedoom_bounty": {
+      "map": "Infinite Doom",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": false
+    },
+    "layercake_bounty": {
+      "map": "Layer Cake",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": true
+    },
+    "shootingstar_bounty": {
+      "map": "Shooting Star",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": true
+    },
+    "snakeprairie_bounty": {
+      "map": "Snake Prairie",
+      "mode": "bounty",
+      "modeFormatted": "Bounty",
+      "active": false
+    },
+    "backyardbowl_brawlball": {
+      "map": "Backyard Bowl",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": false
+    },
+    "beachball_brawlball": {
+      "map": "Beach Ball",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": false
+    },
+    "centerstage_brawlball": {
+      "map": "Center Stage",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": true
+    },
+    "grassknot_brawlball": {
+      "map": "Grass Knot",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": false
+    },
+    "penaltykick_brawlball": {
+      "map": "Penalty Kick",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": false
+    },
+    "pinballdreams_brawlball": {
+      "map": "Pinball Dreams",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": true
+    },
+    "pinholepunt_brawlball": {
+      "map": "Pinhole Punt",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": false
+    },
+    "sneakyfields_brawlball": {
+      "map": "Sneaky Fields",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": true
+    },
+    "spiralingout_brawlball": {
+      "map": "Spiraling Out",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": true
+    },
+    "tripledribble_brawlball": {
+      "map": "Triple Dribble",
+      "mode": "brawlBall",
+      "modeFormatted": "Brawl Ball",
+      "active": true
+    },
+    "crystalarcade_gemgrab": {
+      "map": "Crystal Arcade",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": false
+    },
+    "deathcaptrap_gemgrab": {
+      "map": "Deathcap Trap",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": false
+    },
+    "doubleswoosh_gemgrab": {
+      "map": "Double Swoosh",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": true
+    },
+    "floodedmine_gemgrab": {
+      "map": "Flooded Mine",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": false
+    },
+    "gemfort_gemgrab": {
+      "map": "Gem Fort",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": true
+    },
+    "hardrockmine_gemgrab": {
+      "map": "Hard Rock Mine",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": true
+    },
+    "laststop_gemgrab": {
+      "map": "Last Stop",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": false
+    },
+    "lilygearlake_gemgrab": {
+      "map": "Lilygear Lake",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": false
+    },
+    "rusticarcade_gemgrab": {
+      "map": "Rustic Arcade",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": true
+    },
+    "undermine_gemgrab": {
+      "map": "Undermine",
+      "mode": "gemGrab",
+      "modeFormatted": "Gem Grab",
+      "active": true
+    },
+    "bridgetoofar_heist": {
+      "map": "Bridge Too Far",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "hotpotato_heist": {
+      "map": "Hot Potato",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "kaboomcanyon_heist": {
+      "map": "Kaboom Canyon",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "pitstop_heist": {
+      "map": "Pit Stop",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "safezone_heist": {
+      "map": "Safe Zone",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "safe(r)zone_heist": {
+      "map": "Safe(r) Zone",
+      "mode": "heist",
+      "modeFormatted": "Heist",
+      "active": true
+    },
+    "duelingbeetles_hotzone": {
+      "map": "Dueling Beetles",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "intheliminal_hotzone": {
+      "map": "In the Liminal",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "massiveattack_hotzone": {
+      "map": "Massive Attack",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": false
+    },
+    "openbusiness_hotzone": {
+      "map": "Open Business",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "parallelplays_hotzone": {
+      "map": "Parallel Plays",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "quicktravel_hotzone": {
+      "map": "Quick Travel",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "ringoffire_hotzone": {
+      "map": "Ring of Fire",
+      "mode": "hotZone",
+      "modeFormatted": "Hot Zone",
+      "active": true
+    },
+    "bellesrock_knockout": {
+      "map": "Belle's Rock",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    },
+    "flaringphoenix_knockout": {
+      "map": "Flaring Phoenix",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    },
+    "flowingsprings_knockout": {
+      "map": "Flowing Springs",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    },
+    "goldarmgulch_knockout": {
+      "map": "Goldarm Gulch",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    },
+    "newhorizons_knockout": {
+      "map": "New Horizons",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    },
+    "outintheopen_knockout": {
+      "map": "Out in the Open",
+      "mode": "knockout",
+      "modeFormatted": "Knockout",
+      "active": true
+    }
+  },
+  "names": {
+    "brawlers": {
+      "SHELLY": "Shelly",
+      "COLT": "Colt",
+      "BULL": "Bull",
+      "BROCK": "Brock",
+      "RICO": "Rico",
+      "SPIKE": "Spike",
+      "BARLEY": "Barley",
+      "JESSIE": "Jessie",
+      "NITA": "Nita",
+      "DYNAMIKE": "Dynamike",
+      "EL PRIMO": "El Primo",
+      "MORTIS": "Mortis",
+      "CROW": "Corvo",
+      "POCO": "Poco",
+      "BO": "Bo",
+      "PIPER": "Piper",
+      "PAM": "Pam",
+      "TARA": "Tara",
+      "DARRYL": "Darryl",
+      "PENNY": "Penny",
+      "FRANK": "Frank",
+      "GENE": "Eugênio",
+      "TICK": "Tick",
+      "LEON": "Leon",
+      "ROSA": "Rosa",
+      "CARL": "Carl",
+      "BIBI": "Bibi",
+      "8-BIT": "8-Bit",
+      "SANDY": "Sandy",
+      "BEA": "Bea",
+      "EMZ": "Emz",
+      "MR. P": "Mister P",
+      "MAX": "Max",
+      "JACKY": "Jacky",
+      "GALE": "Gale",
+      "NANI": "Nani",
+      "SPROUT": "Sprout",
+      "SURGE": "Wattson",
+      "COLETTE": "Colette",
+      "AMBER": "Amber",
+      "LOU": "Lou",
+      "BYRON": "Byron",
+      "EDGAR": "Edgar",
+      "RUFFS": "Ruffs",
+      "STU": "Stu",
+      "BELLE": "Belle",
+      "SQUEAK": "Squeak",
+      "GROM": "Grom",
+      "BUZZ": "Buzz",
+      "GRIFF": "Griff",
+      "ASH": "Ash",
+      "MEG": "Meg",
+      "LOLA": "Lola",
+      "FANG": "Fang",
+      "EVE": "Eve",
+      "JANET": "Janet",
+      "BONNIE": "Bonnie",
+      "OTIS": "Otis",
+      "SAM": "Sam",
+      "GUS": "Gus",
+      "BUSTER": "Buster",
+      "CHESTER": "Chester",
+      "GRAY": "Gray",
+      "MANDY": "Mandy",
+      "R-T": "R-T",
+      "WILLOW": "Willow",
+      "MAISIE": "Maisie",
+      "HANK": "Hank",
+      "CORDELIUS": "Cordelius",
+      "DOUG": "Doug",
+      "PEARL": "Pearl",
+      "CHUCK": "Chuck",
+      "CHARLIE": "Charlie",
+      "MICO": "Mico",
+      "KIT": "Kit",
+      "LARRY & LAWRIE": "Larry E Lawrie",
+      "MELODIE": "Melodie",
+      "ANGELO": "Angelo",
+      "DRACO": "Draco",
+      "LILY": "Lily",
+      "BERRY": "Berry",
+      "CLANCY": "Clancy",
+      "MOE": "Moe",
+      "KENJI": "Kenji",
+      "SHADE": "Shade",
+      "JUJU": "Juju",
+      "MEEPLE": "Meeple",
+      "OLLIE": "Ollie",
+      "LUMI": "Lumi",
+      "FINX": "Finx",
+      "JAE-YONG": "Jae-Yong",
+      "KAZE": "Kaze",
+      "ALLI": "Alli",
+      "TRUNK": "Trunk",
+      "MINA": "Mina",
+      "ZIGGY": "Ziggy",
+      "PIERCE": "Pierce",
+      "GIGI": "Gigi",
+      "GLOWY": "Glowy",
+      "SIRIUS": "Sirius",
+      "NAJIA": "Najia",
+      "DAMIAN": "Damian",
+      "STARR NOVA": "Starr Nova",
+      "BOLT": "Bolt",
+      "NORI": "Nori",
+      "WENDY": "Wendy",
+      "COSMO": "Cosmo",
+      "VINCE": "Vince",
+      "THUNDER FROGS": "Sapos Voltaicos",
+      "REY": "Rey",
+      "RUBY": "Ruby",
+      "DRILLER": "Escavadeira"
+    },
+    "modes": {
+      "GEM GRAB": "Pique-gema",
+      "HEIST": "Roubo",
+      "BOUNTY": "Caça-estrelas",
+      "SOLO SHOWDOWN": "COMBATE SOLITÁRIO",
+      "SHOWDOWN": "Combate",
+      "BRAWL BALL": "Fute-Brawl",
+      "SPIRIT WARS": "CONFLITOS ESPIRITUAIS",
+      "BIG GAME": "TODOS CONTRA UM",
+      "ROBO RUMBLE": "CAOS CIBERNÉTICO",
+      "DUO SHOWDOWN": "COMBATE DUPLO",
+      "BOSS FIGHT": "ROBÔ CHEFÃO",
+      "UPSIDE DOWN": "O MUNDO INVERTIDO",
+      "TAKEDOWN": "CAÇA AO CHEFE",
+      "LONE STAR": "ESTRELA SOLITÁRIA",
+      "PRESENT PLUNDER": "Amigo roubado",
+      "HOT ZONE": "Zona estratégica",
+      "SUPER CITY RAMPAGE": "CIDADE CAÓTICA",
+      "KNOCKOUT": "Nocaute",
+      "CARRY THE GIFT": "CARREGUE O PRESENTE",
+      "BASKET BRAWL": "Basquete-Brawl",
+      "VOLLEY BRAWL": "Volei-Brawl",
+      "DUELS": "Duelos",
+      "WIPEOUT": "Extermínio",
+      "PAYLOAD": "Empurra e puxa",
+      "BOT DROP": "Invasão robótica",
+      "HUNTERS": "DIA DE CAÇA",
+      "LAST STAND": "ÚLTIMA INVESTIDA",
+      "WIPEOUT 5V5": "Extermínio 5v5",
+      "BRAWL BALL 5V5": "Fute-Brawl 5v5",
+      "GEM GRAB 5V5": "PIQUE-GEMA 5x5",
+      "TROPHY ESCAPE": "FUGA DE TROFÉUS",
+      "KNOCKOUT 5V5": "Nocaute 5v5",
+      "GODZILLA CITY SMASH": "GODZILLA, O TERROR DA CIDADE",
+      "PAINT BRAWL": "Paint-Brawl",
+      "TRIO SHOWDOWN": "COMBATE TRIPLO",
+      "DRUM ROLL": "TROCA-BRAWLER",
+      "SOUL COLLECTOR": "COLECIONADOR DE ALMAS",
+      "CLEANING DUTY": "OPERAÇÃO LIMPEZA",
+      "SOLO SHOWDOWN LIMBO": "COMBATE SOLITÁRIO NO LIMBO",
+      "KNOCKOUT LIMBO": "NOCAUTE NO LIMBO",
+      "TRIO SHOWDOWN LIMBO": "COMBATE TRIPLO NO LIMBO",
+      "SPECIAL DELIVERY": "ENTREGA ESPECIAL",
+      "SPECIAL DELIVERY 2V2": "ENTREGA ESPECIAL 2X2",
+      "BRAWL HOCKEY": "Hóquei-Brawl",
+      "BRAWL HOCKEY 2V2": "HÓQUEI-BRAWL 2X2",
+      "GEM GRAB 2V2": "PIQUE-GEMA 2X2",
+      "BRAWL BALL 2V2": "FUTE-BRAWL 2x2",
+      "KNOCKOUT 2V2": "NOCAUTE 2x2",
+      "HOT ZONE 2V2": "ZONA ESTRATÉGICA 2X2",
+      "BASKET BRAWL 2V2": "BASQUETE-BRAWL 2X2",
+      "TOKEN RUN": "CORRIDA DAS FICHAS",
+      "TREASURE HUNT": "CAÇA AO TESOURO",
+      "VIP HUNT": "CAÇA VIP",
+      "BRAWL ARENA": "Arena Brawl",
+      "SAMURAI SMASH": "IRA DE SAMURAI",
+      "DODGEBRAWL": "DODGEBRAWL",
+      "SUBWAY RUN": "CORRIDA DO SUBWAY",
+      "TRIO WIPEOUT": "EXTERMÍNIO EM TRIOS",
+      "TRIO GEM GRAB": "PIQUE-GEMA EM TRIOS",
+      "UPSIDE SHOWDOWN": "COMBATE INVERTIDO",
+      "LOVE BOMBING": "AMOR EXPLOSIVO",
+      "SAFE BLAST": "COFRE-BUM",
+      "DUO MEGA BOSS": "DUO CHEFÃO",
+      "TROPHY THIEVES": "Ladrões de troféus",
+      "SHADOW SMASH": "CAÇA ÀS SOMBRAS",
+      "LOADED SHOWDOWN": "COMBATE REPAGINADO",
+      "SUPER BALL": "MEGABOLA",
+      "5 PLAYER VOID BOSS": "CHEFÃO DO VÁCUO x 5 JOGADORES",
+      "LOADED DUO SHOWDOWN": "COMBATE DUPLO REPAGINADO",
+      "SUPER HOCKEY": "SUPERHÓQUEI-BRAWL",
+      "FOOD FIGHT": "Guerra de comida",
+      "COMBAT COOKING": "COMBATE CULINÁRIO",
+      "MECHA GUARD": "REPARO ROBÓTICO",
+      "HIDE & SEEK": "CAÇA E CAÇADOR",
+      "MEGA BOSS DUO (20 PLAYER)": "DUO MEGACHEFÃO (20 JOGADORES)",
+      "MEGA SHOWDOWN": "Megacombate",
+      "COUNTERLIGHT": "CONTRALUZ",
+      "MEGA DUO SHOWDOWN": "MEGACOMBATE DUPLO"
+    },
+    "maps": {
+      "CANAL GRANDE": "Canal grande",
+      "DRY SEASON": "Estação seca",
+      "EXCEL": "Eminente",
+      "HIDEOUT": "Tocaia",
+      "INFINITE DOOM": "Destino fatídico",
+      "LAYER CAKE": "Bolo em camadas",
+      "SHOOTING STAR": "Campo de tiro",
+      "SNAKE PRAIRIE": "Pradaria traiçoeira",
+      "BACKYARD BOWL": "Bocha",
+      "BEACH BALL": "Bola na orla",
+      "CENTER STAGE": "Centro do palco",
+      "GRASS KNOT": "Torrão gramado",
+      "PENALTY KICK": "Pênalti",
+      "PINBALL DREAMS": "Pintando o pinball",
+      "PINHOLE PUNT": "Tiro de meta",
+      "SNEAKY FIELDS": "Campos ardilosos",
+      "SPIRALING OUT": "Espiralada",
+      "TRIPLE DRIBBLE": "Drible triplo",
+      "CRYSTAL ARCADE": "Fliperama de cristal",
+      "DEATHCAP TRAP": "Arapuca mortal",
+      "DOUBLE SWOOSH": "Arco duplo",
+      "FLOODED MINE": "Mina inundada",
+      "GEM FORT": "Forte de gemas",
+      "HARD ROCK MINE": "Mina rochosa",
+      "LAST STOP": "Última parada",
+      "LILYGEAR LAKE": "Lago dos lírios",
+      "RUSTIC ARCADE": "Fliperama rústico",
+      "UNDERMINE": "Ilumina",
+      "BRIDGE TOO FAR": "Ponte inalcançável",
+      "HOT POTATO": "Batata quente",
+      "KABOOM CANYON": "Ravina kabum",
+      "PIT STOP": "Pit stop",
+      "SAFE ZONE": "Zona segura",
+      "SAFE(R) ZONE": "Zona de proteção",
+      "DUELING BEETLES": "Besouros brigões",
+      "IN THE LIMINAL": "No liminar",
+      "MASSIVE ATTACK": "Ataque em massa",
+      "OPEN BUSINESS": "Aberto",
+      "PARALLEL PLAYS": "Jogadas paralelas",
+      "QUICK TRAVEL": "Viagem rápida",
+      "RING OF FIRE": "Anel de fogo",
+      "BELLE'S ROCK": "Rocha da Belle",
+      "FLARING PHOENIX": "Fênix flamejante",
+      "FLOWING SPRINGS": "Fontes fartas",
+      "GOLDARM GULCH": "Caverna do braço dourado",
+      "NEW HORIZONS": "Novos horizontes",
+      "OUT IN THE OPEN": "Descampado"
+    },
+    "descriptions": {}
+  }
+}

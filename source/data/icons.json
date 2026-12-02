@@ -1,0 +1,442 @@
+{
+  "sourcePage": "https://www.brawlplanet.com/pt-br/brawlers",
+  "collectedAt": "2026-12-01T18:51:33.713Z",
+  "icons": {
+    "THUNDER FROGS": {
+      "local": "/assets/brawlers/thunder_frogs@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/thunder_frogs@128.webp"
+    },
+    "VINCE": {
+      "local": "/assets/brawlers/vince@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/vince@128.webp"
+    },
+    "WENDY": {
+      "local": "/assets/brawlers/wendy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/wendy@128.webp"
+    },
+    "AMBER": {
+      "local": "/assets/brawlers/amber@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/amber@128.webp"
+    },
+    "COSMO": {
+      "local": "/assets/brawlers/cosmo@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/cosmo@128.webp"
+    },
+    "HANK": {
+      "local": "/assets/brawlers/hank@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/hank@128.webp"
+    },
+    "SHADE": {
+      "local": "/assets/brawlers/shade@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/shade@128.webp"
+    },
+    "R-T": {
+      "local": "/assets/brawlers/r-t@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/r-t@128.webp"
+    },
+    "GUS": {
+      "local": "/assets/brawlers/gus@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/gus@128.webp"
+    },
+    "JUJU": {
+      "local": "/assets/brawlers/juju@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/juju@128.webp"
+    },
+    "STARR NOVA": {
+      "local": "/assets/brawlers/starr_nova@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/starr_nova@128.webp"
+    },
+    "MR. P": {
+      "local": "/assets/brawlers/mr._p@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/mr._p@128.webp"
+    },
+    "BOLT": {
+      "local": "/assets/brawlers/bolt@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bolt@128.webp"
+    },
+    "GIGI": {
+      "local": "/assets/brawlers/gigi@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/gigi@128.webp"
+    },
+    "ASH": {
+      "local": "/assets/brawlers/ash@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/ash@128.webp"
+    },
+    "CHUCK": {
+      "local": "/assets/brawlers/chuck@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/chuck@128.webp"
+    },
+    "NORI": {
+      "local": "/assets/brawlers/nori@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/nori@128.webp"
+    },
+    "TRUNK": {
+      "local": "/assets/brawlers/trunk@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/trunk@128.webp"
+    },
+    "GLOWY": {
+      "local": "/assets/brawlers/glowy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/glowy@128.webp"
+    },
+    "LUMI": {
+      "local": "/assets/brawlers/lumi@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/lumi@128.webp"
+    },
+    "FINX": {
+      "local": "/assets/brawlers/finx@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/finx@128.webp"
+    },
+    "DRACO": {
+      "local": "/assets/brawlers/draco@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/draco@128.webp"
+    },
+    "MINA": {
+      "local": "/assets/brawlers/mina@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/mina@128.webp"
+    },
+    "PIERCE": {
+      "local": "/assets/brawlers/pierce@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/pierce@128.webp"
+    },
+    "MELODIE": {
+      "local": "/assets/brawlers/melodie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/melodie@128.webp"
+    },
+    "JANET": {
+      "local": "/assets/brawlers/janet@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/janet@128.webp"
+    },
+    "RUFFS": {
+      "local": "/assets/brawlers/ruffs@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/ruffs@128.webp"
+    },
+    "MOE": {
+      "local": "/assets/brawlers/moe@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/moe@128.webp"
+    },
+    "LOU": {
+      "local": "/assets/brawlers/lou@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/lou@128.webp"
+    },
+    "DOUG": {
+      "local": "/assets/brawlers/doug@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/doug@128.webp"
+    },
+    "GRAY": {
+      "local": "/assets/brawlers/gray@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/gray@128.webp"
+    },
+    "KAZE": {
+      "local": "/assets/brawlers/kaze@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/kaze@128.webp"
+    },
+    "EVE": {
+      "local": "/assets/brawlers/eve@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/eve@128.webp"
+    },
+    "PEARL": {
+      "local": "/assets/brawlers/pearl@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/pearl@128.webp"
+    },
+    "OLLIE": {
+      "local": "/assets/brawlers/ollie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/ollie@128.webp"
+    },
+    "LOLA": {
+      "local": "/assets/brawlers/lola@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/lola@128.webp"
+    },
+    "MAISIE": {
+      "local": "/assets/brawlers/maisie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/maisie@128.webp"
+    },
+    "DAMIAN": {
+      "local": "/assets/brawlers/damian@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/damian@128.webp"
+    },
+    "CARL": {
+      "local": "/assets/brawlers/carl@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/carl@128.webp"
+    },
+    "BO": {
+      "local": "/assets/brawlers/bo@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bo@128.webp"
+    },
+    "8-BIT": {
+      "local": "/assets/brawlers/8-bit@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/8-bit@128.webp"
+    },
+    "SAM": {
+      "local": "/assets/brawlers/sam@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/sam@128.webp"
+    },
+    "ALLI": {
+      "local": "/assets/brawlers/alli@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/alli@128.webp"
+    },
+    "JAE-YONG": {
+      "local": "/assets/brawlers/jae-yong@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/jae-yong@128.webp"
+    },
+    "MEEPLE": {
+      "local": "/assets/brawlers/meeple@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/meeple@128.webp"
+    },
+    "ROSA": {
+      "local": "/assets/brawlers/rosa@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/rosa@128.webp"
+    },
+    "CHESTER": {
+      "local": "/assets/brawlers/chester@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/chester@128.webp"
+    },
+    "STU": {
+      "local": "/assets/brawlers/stu@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/stu@128.webp"
+    },
+    "COLETTE": {
+      "local": "/assets/brawlers/colette@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/colette@128.webp"
+    },
+    "MICO": {
+      "local": "/assets/brawlers/mico@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/mico@128.webp"
+    },
+    "CHARLIE": {
+      "local": "/assets/brawlers/charlie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/charlie@128.webp"
+    },
+    "GALE": {
+      "local": "/assets/brawlers/gale@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/gale@128.webp"
+    },
+    "ZIGGY": {
+      "local": "/assets/brawlers/ziggy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/ziggy@128.webp"
+    },
+    "SQUEAK": {
+      "local": "/assets/brawlers/squeak@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/squeak@128.webp"
+    },
+    "PAM": {
+      "local": "/assets/brawlers/pam@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/pam@128.webp"
+    },
+    "BUSTER": {
+      "local": "/assets/brawlers/buster@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/buster@128.webp"
+    },
+    "SPROUT": {
+      "local": "/assets/brawlers/sprout@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/sprout@128.webp"
+    },
+    "SIRIUS": {
+      "local": "/assets/brawlers/sirius@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/sirius@128.webp"
+    },
+    "EL PRIMO": {
+      "local": "/assets/brawlers/el_primo@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/el_primo@128.webp"
+    },
+    "WILLOW": {
+      "local": "/assets/brawlers/willow@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/willow@128.webp"
+    },
+    "BELLE": {
+      "local": "/assets/brawlers/belle@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/belle@128.webp"
+    },
+    "PENNY": {
+      "local": "/assets/brawlers/penny@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/penny@128.webp"
+    },
+    "NAJIA": {
+      "local": "/assets/brawlers/najia@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/najia@128.webp"
+    },
+    "BERRY": {
+      "local": "/assets/brawlers/berry@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/berry@128.webp"
+    },
+    "MAX": {
+      "local": "/assets/brawlers/max@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/max@128.webp"
+    },
+    "GRIFF": {
+      "local": "/assets/brawlers/griff@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/griff@128.webp"
+    },
+    "JESSIE": {
+      "local": "/assets/brawlers/jessie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/jessie@128.webp"
+    },
+    "MANDY": {
+      "local": "/assets/brawlers/mandy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/mandy@128.webp"
+    },
+    "ANGELO": {
+      "local": "/assets/brawlers/angelo@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/angelo@128.webp"
+    },
+    "OTIS": {
+      "local": "/assets/brawlers/otis@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/otis@128.webp"
+    },
+    "BONNIE": {
+      "local": "/assets/brawlers/bonnie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bonnie@128.webp"
+    },
+    "NANI": {
+      "local": "/assets/brawlers/nani@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/nani@128.webp"
+    },
+    "TARA": {
+      "local": "/assets/brawlers/tara@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/tara@128.webp"
+    },
+    "KIT": {
+      "local": "/assets/brawlers/kit@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/kit@128.webp"
+    },
+    "BIBI": {
+      "local": "/assets/brawlers/bibi@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bibi@128.webp"
+    },
+    "CLANCY": {
+      "local": "/assets/brawlers/clancy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/clancy@128.webp"
+    },
+    "RICO": {
+      "local": "/assets/brawlers/rico@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/rico@128.webp"
+    },
+    "BEA": {
+      "local": "/assets/brawlers/bea@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bea@128.webp"
+    },
+    "NITA": {
+      "local": "/assets/brawlers/nita@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/nita@128.webp"
+    },
+    "CORDELIUS": {
+      "local": "/assets/brawlers/cordelius@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/cordelius@128.webp"
+    },
+    "DARRYL": {
+      "local": "/assets/brawlers/darryl@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/darryl@128.webp"
+    },
+    "KENJI": {
+      "local": "/assets/brawlers/kenji@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/kenji@128.webp"
+    },
+    "EMZ": {
+      "local": "/assets/brawlers/emz@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/emz@128.webp"
+    },
+    "BUZZ": {
+      "local": "/assets/brawlers/buzz@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/buzz@128.webp"
+    },
+    "SANDY": {
+      "local": "/assets/brawlers/sandy@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/sandy@128.webp"
+    },
+    "POCO": {
+      "local": "/assets/brawlers/poco@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/poco@128.webp"
+    },
+    "LILY": {
+      "local": "/assets/brawlers/lily@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/lily@128.webp"
+    },
+    "MORTIS": {
+      "local": "/assets/brawlers/mortis@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/mortis@128.webp"
+    },
+    "MEG": {
+      "local": "/assets/brawlers/meg@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/meg@128.webp"
+    },
+    "SURGE": {
+      "local": "/assets/brawlers/surge@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/surge@128.webp"
+    },
+    "JACKY": {
+      "local": "/assets/brawlers/jacky@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/jacky@128.webp"
+    },
+    "BARLEY": {
+      "local": "/assets/brawlers/barley@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/barley@128.webp"
+    },
+    "SPIKE": {
+      "local": "/assets/brawlers/spike@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/spike@128.webp"
+    },
+    "BROCK": {
+      "local": "/assets/brawlers/brock@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/brock@128.webp"
+    },
+    "GROM": {
+      "local": "/assets/brawlers/grom@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/grom@128.webp"
+    },
+    "FANG": {
+      "local": "/assets/brawlers/fang@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/fang@128.webp"
+    },
+    "PIPER": {
+      "local": "/assets/brawlers/piper@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/piper@128.webp"
+    },
+    "BULL": {
+      "local": "/assets/brawlers/bull@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/bull@128.webp"
+    },
+    "BYRON": {
+      "local": "/assets/brawlers/byron@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/byron@128.webp"
+    },
+    "LEON": {
+      "local": "/assets/brawlers/leon@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/leon@128.webp"
+    },
+    "COLT": {
+      "local": "/assets/brawlers/colt@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/colt@128.webp"
+    },
+    "EDGAR": {
+      "local": "/assets/brawlers/edgar@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/edgar@128.webp"
+    },
+    "TICK": {
+      "local": "/assets/brawlers/tick@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/tick@128.webp"
+    },
+    "GENE": {
+      "local": "/assets/brawlers/gene@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/gene@128.webp"
+    },
+    "FRANK": {
+      "local": "/assets/brawlers/frank@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/frank@128.webp"
+    },
+    "DYNAMIKE": {
+      "local": "/assets/brawlers/dynamike@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/dynamike@128.webp"
+    },
+    "CROW": {
+      "local": "/assets/brawlers/crow@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/crow@128.webp"
+    },
+    "SHELLY": {
+      "local": "/assets/brawlers/shelly@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/shelly@128.webp"
+    },
+    "LARRY & LAWRIE": {
+      "local": "/assets/brawlers/larry_&_lawrie@128.webp",
+      "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers/larry_&_lawrie@128.webp"
+    }
+  }
+}

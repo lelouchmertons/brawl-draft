@@ -1,0 +1,64 @@
+BRAWL DRAFT v0.6.0 — PWA COM PLANET + SLES
+
+COMO ABRIR LOCALMENTE
+Extraia o ZIP inteiro e execute iniciar.cmd. O iniciador encontra Node.js 20+ no
+PATH ou no runtime do Codex. Abra http://127.0.0.1:3210 em Chrome ou Edge.
+Na primeira abertura, aguarde "Pronto para usar offline". O navegador salva
+interface, dados e os 109 ícones. Depois, mesmo com o servidor parado, o mesmo
+endereço e navegador conseguem abrir a cópia offline. Não abra index.html direto.
+
+INSTALAR
+Em navegador compatível, use Instalar app ou a opção de instalação no menu do
+navegador. A versão publicada exige HTTPS; localhost funciona para desenvolvimento.
+Disponibilidade e apresentação da instalação variam por navegador/dispositivo.
+O cache offline pode funcionar mesmo sem instalar. Limpar dados do navegador remove
+a cópia offline e o draft salvo. Mantenha o mesmo endereço/porta para reaproveitá-los.
+
+FONTES
+Brawlytix retirado de todos os cálculos, tiers, interface e coleta.
+Contexto: Planet 55%, Sles 45%, normalizados quando uma fonte não cobre o caso.
+Continua usando a nota contextual Planet, o consenso de posições e bônus de meta.
+O tier discreto usa mediana ponderada 55/45: com os dois disponíveis, prevalece
+Planet; Sles fornece fallback se faltar tier Planet. As duas notas são visíveis
+ao passar o mouse no badge. A lista geral Sles não informa data editorial; isso
+não deve ser confundido com a data do seu modelo estatístico.
+Planet: taxas por mapa, matrizes de counter/sinergia do modo e tiers gerais.
+Sles: modelo público para mapa/draft e lista geral declarada no cliente.
+Taxas e vantagens exibidas nos cartões continuam sendo do Planet. O prognóstico
+MD3 é a adaptação local Sles, sem diferença de ranks ou habilidade individual.
+
+COMO O BOTÃO ATUALIZAR FUNCIONA
+Servidor local: consulta oito arquivos Planet, modelo Sles e tiers dos dois sites.
+Planet usa ETag/304 para reutilizar arquivos sem mudanças. Coletas bem-sucedidas
+têm intervalo mínimo de 15 minutos por execução do servidor. Sem servidor/rede,
+a atualização falha e a última cópia completa permanece disponível.
+PWA hospedada: o botão consulta o snapshot publicado no nosso endereço, não faz
+scraping de cada site pelo navegador. Se houver uma geração nova, baixa apenas
+os recursos alterados, valida seus hashes e ativa a cópia inteira. Recarrega a
+interface mantendo o draft salvo. Se nada mudou, informa que a base já é recente.
+O botão não cria uma coleta nova no servidor da hospedagem estática.
+Não existe atualização periódica ou coleta em segundo plano nesta versão.
+
+ATUALIZAR E PUBLICAR O SNAPSHOT HOSPEDADO
+O pacote web contém source/ com o coletor e build-web.cjs com a exportação.
+1. node source/server.cjs --refresh
+2. node build-web.cjs
+3. Publicar a nova pasta dist na hospedagem (Sites ou Vercel).
+Na Vercel, configurar Framework Other, Build Command node build-web.cjs e Output
+Directory dist; vercel.json já declara isso. Sem dependências de pacote externas.
+Mudanças de formato ou URL das fontes exigem manutenção daquele adaptador.
+Não é necessário reconstruir a interface a cada atualização de estatísticas.
+Novos brawlers podem exigir também atualizar catálogo, nomes e ícones.
+
+USO DO DRAFT
+Selecione mapa e first pick. Ordem 1 / 2-3 / 4-5 / 6.
+Um campo por time, seis bans compartilhados. Digite abreviação + Enter; o foco
+acompanha a ordem. Nome banido gera aviso. Conflitos usam ordem alfabética.
+Counter exige matchup médio positivo no Planet; Equilíbrio permite desvantagens.
+As letras ao lado dos nomes representam meta geral, não um tier específico do mapa.
+Carregar exemplo gera seis picks, seis bans e prognóstico. Não garante draft ótimo.
+
+VERIFICAÇÃO
+32 testes automatizados: node --test tests.cjs evidence-tests.cjs pwa-tests.cjs
+Testado no navegador: cache pronto, picks/foco, remoção do Brawlytix, reabertura com
+servidor desligado, consulta offline de counters/sinergias e preservação após falha.
