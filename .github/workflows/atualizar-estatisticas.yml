@@ -1,0 +1,30 @@
+name: Atualizar estatisticas
+
+on:
+  workflow_dispatch:
+  schedule:
+    # UTC: 09:17 = 06:17 em Brasilia. O horario pode sofrer atraso no GitHub.
+    - cron: '17 9 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-estatisticas
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Coletar Planet e Sles
+        run: node source/server.cjs --refresh
+      - name: Verificar integridade offline
+        run: node --test source/pwa-tests.cjs
+      - name: Publicar dados no repositorio
+        run: node scripts/commit-data.cjs
