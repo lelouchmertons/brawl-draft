@@ -49,18 +49,25 @@ function put(name, team) {
   if (mutate(draft => { draft.picks[index] = name; })) focusNextPick();
 }
 function setContext() { ctx = E.context(data.maps, state.mapId, data.pairs[data.maps[state.mapId].mode], data.evidence); }
+function modeIcon(mode) { return '<img class="mode-icon" src="/assets/modes/'+esc(mode)+'.png" width="28" height="28" alt="">'; }
 function drawMapOptions() {
   const search = E.normalize($('mapSearch').value);
-  const maps = Object.entries(data.maps).filter(([id, m]) => m.active && E.normalize(`${mapName(m)} ${m.map} ${modeName(m)} ${id}`).includes(search)).sort((a, b) => modeName(a[1]).localeCompare(modeName(b[1]), 'pt-BR') || mapName(a[1]).localeCompare(mapName(b[1]), 'pt-BR'));
-  const currentIncluded = maps.some(([id]) => id === state.mapId);
-  let html = !currentIncluded ? `<option value="${esc(state.mapId)}">Selecionado: ${esc(mapName(data.maps[state.mapId]))}</option>` : '';
-  if (!maps.length) html += '<option disabled>Nenhum mapa encontrado</option>';
-  for (const [id, map] of maps) html += `<option value="${esc(id)}" ${id === state.mapId ? 'selected' : ''}>${esc(mapName(map))} · ${esc(modeName(map))}</option>`;
-  $('mapSelect').innerHTML = html; $('mapSelect').value = state.mapId;
+  const maps = Object.entries(data.maps).filter(([id,m])=>m.active && E.normalize(mapName(m)+' '+m.map+' '+modeName(m)+' '+id).includes(search)).sort((a,b)=>modeName(a[1]).localeCompare(modeName(b[1]),'pt-BR')||mapName(a[1]).localeCompare(mapName(b[1]),'pt-BR'));
+  const current = data.maps[state.mapId];
+  $('mapSelect').innerHTML = '<option value="'+esc(state.mapId)+'">'+esc(mapName(current))+'</option>'+maps.filter(([id])=>id!==state.mapId).map(([id,m])=>'<option value="'+esc(id)+'">'+esc(mapName(m))+'</option>').join('');
+  $('mapSelect').value=state.mapId;
+  $('mapMenuSelected').innerHTML=modeIcon(current.mode)+'<span id="mapMenuText"><strong>'+esc(mapName(current))+'</strong><small>'+esc(modeName(current))+'</small></span>';
+  const groups = new Map();
+  for(const row of maps){const mode=row[1].mode;if(!groups.has(mode))groups.set(mode,[]);groups.get(mode).push(row);}
+  $('mapOptions').innerHTML=maps.length?[...groups].map(([mode,rows])=>'<section class="map-mode-group" role="group" aria-labelledby="map-group-'+esc(mode)+'"><h3 id="map-group-'+esc(mode)+'">'+modeIcon(mode)+'<span>'+esc(modeName(rows[0][1]))+'</span><small>'+rows.length+(rows.length===1?' mapa':' mapas')+'</small></h3>'+rows.map(([id,m])=>'<button type="button" class="map-option" role="option" tabindex="-1" aria-selected="'+(id===state.mapId)+'" data-map-id="'+esc(id)+'"><span>'+esc(mapName(m))+'</span>'+(id===state.mapId?'<span class="map-selected-mark" aria-hidden="true">✓</span>':'')+'</button>').join('')+'</section>').join(''):'<p class="map-no-results" role="status">Nenhum mapa encontrado.</p>';
+}
+function setMapMenu(open,focusOption=false) {
+  $('mapMenuPanel').hidden=!open;$('mapMenuButton').setAttribute('aria-expanded',String(open));
+  if(open&&focusOption){const option=$('mapOptions').querySelector('[aria-selected="true"]')||$('mapOptions').querySelector('[role="option"]');if(option){option.tabIndex=0;option.focus({preventScroll:true});option.scrollIntoView({block:'nearest'});}}
 }
 function drawMapMeta() {
   const m = ctx.map;
-  $('mapMeta').innerHTML = `<span class="chip yellow">${esc(modeName(m))}</span><span class="chip">${esc(m.map)}</span><span class="chip">${Number(m.match_count || 0).toLocaleString('pt-BR')} partidas no mapa</span><span class="chip">${m.active ? 'Na rotação da fonte' : 'Mapa arquivado'}</span>`;
+  $('mapMeta').innerHTML = `<span class="chip yellow mode-chip">${modeIcon(m.mode)}${esc(modeName(m))}</span><span class="chip">${esc(m.map)}</span><span class="chip">${Number(m.match_count || 0).toLocaleString('pt-BR')} partidas no mapa</span><span class="chip">${m.active ? 'Na rotação da fonte' : 'Mapa arquivado'}</span>`;
 }
 function slot(kind, index, label, next) {
   const name = state[kind][index];
@@ -224,7 +231,19 @@ document.addEventListener('click', event => {
   }
   if (button.dataset.query) { $('brawlerSearch').value = display(button.dataset.query); drawExplore(); }
 });
-$('mapSearch').addEventListener('input', drawMapOptions);
+$('mapSearch').addEventListener('input',()=>{drawMapOptions();setMapMenu(true);});
+$('mapMenuButton').onclick=()=>setMapMenu($('mapMenuPanel').hidden,true);
+$('mapMenuButton').addEventListener('keydown',event=>{if(['ArrowDown','ArrowUp'].includes(event.key)){event.preventDefault();setMapMenu(true,true);}});
+$('mapOptions').addEventListener('click',event=>{const option=event.target.closest('[data-map-id]');if(!option)return;const id=option.dataset.mapId;setMapMenu(false);if(id!==state.mapId)mutate(draft=>{draft.mapId=id;});$('mapMenuButton').focus({preventScroll:true});});
+$('mapOptions').addEventListener('keydown',event=>{
+  if(event.key==='Escape'){event.preventDefault();setMapMenu(false);$('mapMenuButton').focus();return;}
+  if(!['ArrowDown','ArrowUp','Home','End'].includes(event.key))return;event.preventDefault();const options=[...$('mapOptions').querySelectorAll('[role="option"]')];if(!options.length)return;
+  const index=options.indexOf(document.activeElement),next=event.key==='Home'?0:event.key==='End'?options.length-1:event.key==='ArrowDown'?Math.min(options.length-1,index+1):Math.max(0,index-1);options.forEach(o=>o.tabIndex=-1);options[next].tabIndex=0;options[next].focus();
+});
+$('mapSearch').addEventListener('keydown',event=>{if(event.key==='ArrowDown'){event.preventDefault();setMapMenu(true,true);}else if(event.key==='Escape'){event.preventDefault();setMapMenu(false);}});
+document.addEventListener('click',event=>{if(!event.target.closest('.map-control')&&event.target!==$('mapSearch'))setMapMenu(false);});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('mapMenuPanel').hidden)setMapMenu(false);});
+document.addEventListener('focusin',event=>{if(!event.target.closest('.map-control')&&event.target!==$('mapSearch'))setMapMenu(false);});
 $('mapSelect').addEventListener('change', event => mutate(draft => { draft.mapId = event.target.value; }));
 $('firstSelect').addEventListener('change', event => { if (mutate(draft => { draft.first = Number(event.target.value); })) focusNextPick(); });
 $('brawlerSearch').addEventListener('input', () => { drawExplore(); drawBans(); }); $('intentSelect').addEventListener('change', () => { if ($('intentSelect').value === 'counter') { $('prioritySelect').value = 'counter'; drawRecommendations(); } drawExplore(); drawBans(); });

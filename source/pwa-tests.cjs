@@ -5,6 +5,7 @@ test('PWA index covers every required file and its exact contents',()=>{
  for(const f of index.files)assert.equal(hash('sha256').update(fs.readFileSync(path.join(__dirname,f.url))).digest('hex'),f.sha256);
  const bundle=JSON.parse(fs.readFileSync(path.join(__dirname,'data/snapshot.json')));assert.deepEqual(Object.keys(bundle.meta.sources).sort(),['planet','sles']);assert.equal(Object.keys(bundle.pairs).length,6);
  const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'manifest.webmanifest')));assert.equal(manifest.display,'standalone');assert(manifest.icons.some(i=>i.sizes==='512x512'));
+ for(const mode of new Set(Object.values(bundle.maps).filter(m=>m.active).map(m=>m.mode)))assert(index.files.some(f=>f.url==='/assets/modes/'+mode+'.png'),'Missing offline mode icon: '+mode);
 });
 test('Offline generations commit only after validation, reuse unchanged assets and roll back failed downloads',async()=>{
  const maps=new Map(),listeners={},calls=[];let version='a',broken=false;

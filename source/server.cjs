@@ -75,6 +75,7 @@ async function refresh() {
 const publicFiles = new Set(['index.html', 'style.css', 'app.js', 'engine.js', 'forecast.js', 'evidence.js', 'pwa.js', 'sw.js', 'manifest.webmanifest', 'offline-index.json', 'config.json', ...fs.readdirSync(dataRoot).filter(name => name.endsWith('.json')).map(name => `data/${name}`)]);
 for (const name of fs.readdirSync(path.join(root, 'assets/brawlers'))) if (name.endsWith('.webp')) publicFiles.add(`assets/brawlers/${name}`);
 publicFiles.add('assets/unknown.svg');
+for(const name of fs.readdirSync(path.join(root,'assets/modes')))if(name.endsWith('.png'))publicFiles.add('assets/modes/'+name);
 for(const name of fs.readdirSync(path.join(root,'assets/pwa')))publicFiles.add('assets/pwa/'+name);
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png':'image/png', '.webmanifest':'application/manifest+json' };
 const server = http.createServer(async (req, res) => {
