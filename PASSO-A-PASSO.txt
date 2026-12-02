@@ -1,0 +1,47 @@
+BRAWL DRAFT — VERCEL COM COLETA AUTOMATICA
+
+Este pacote nao cria contas, agenda nada ou publica sozinho antes da conexao.
+Ele inclui um workflow pronto para rodar no seu repositorio GitHub.
+
+1. Instale GitHub Desktop de https://desktop.github.com e entre no GitHub.
+2. No Desktop: File > New repository. Nome: brawl-draft. Escolha uma pasta local.
+3. Abra essa pasta no Explorador. Copie TODO o CONTEUDO deste ZIP extraido para
+   ela, incluindo .github, source, scripts, vercel.json, package.json e build-web.cjs.
+   Nao copie somente o ZIP nem crie uma pasta adicional por cima dos arquivos.
+4. No Desktop: escreva uma mensagem de commit, Commit to main, Publish repository.
+   Deixe Keep this code private marcado e escolha sua conta pessoal.
+5. Na Vercel, entre com essa mesma conta GitHub. Add New > Project > importe brawl-draft.
+6. Root Directory: raiz do repositorio. Framework: Other.
+   Build Command: node build-web.cjs. Output Directory: dist. Clique Deploy.
+7. No GitHub, Settings > Actions > General: confira que Actions esta permitido.
+   O workflow declara contents: write. Se a politica do repositorio impedir a
+   escrita, habilite Workflow permissions > Read and write permissions e salve.
+8. Abra Actions > Atualizar estatisticas > Run workflow > main > Run workflow.
+9. Aguarde os passos ficarem verdes. Confira o novo commit de dados e a publicacao
+   Ready em Vercel > Deployments. No app, clique Atualizar estatisticas.
+
+DEPOIS DA CONFIGURACAO
+A coleta roda diariamente por volta de 06:17 de Brasilia, no GitHub, sem seu PC.
+Horarios de agendamentos do GitHub podem atrasar. A branch principal deve conter
+.github/workflows/atualizar-estatisticas.yml. Run workflow permite coleta antecipada.
+O workflow consulta Planet e Sles, valida e grava os JSONs. A Vercel recompila
+automaticamente apos o commit. Isso republica a base sem voce subir arquivos.
+Nao requer Blob, banco ou token pessoal configurado no codigo.
+As contas/plano e politicas do GitHub/Vercel determinam disponibilidade e cotas.
+
+O BOTAO DO APP
+Baixa a ultima versao publicada. Nao inicia o workflow GitHub nem faz scraping
+dos sites a partir do navegador. A PWA continua funcionando offline com a base anterior.
+
+SE FALHAR
+Passo de coleta vermelho: nao ha commit nem nova publicacao; a base anterior fica.
+Falha opcional do Sles: o coletor preserva o modelo/lista Sles anteriores e registra
+o aviso no log. O Planet pode continuar atualizado. Brawlytix esta excluido.
+Commit sem Deploy: confira integracao Git, branch Production e identidade do autor
+na Vercel. Use a mesma conta pessoal nos dois servicos.
+Erro git push 403: confira permissions de Actions e regras de protecao da main.
+Mudancas no formato das fontes podem exigir manutencao do coletor.
+
+VERIFICACAO LOCAL
+Build e testes de cache foram executados neste pacote. A execucao no GitHub e a
+conexao com sua conta Vercel so podem ser confirmadas depois dos passos acima.
