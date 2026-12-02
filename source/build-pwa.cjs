@@ -8,7 +8,7 @@ function build(root=__dirname,mode='local'){
   const bundle={schema:1,maps:read('pl-results.json'),props:read('mapas-e-nomes.json'),manifest:read('manifesto.json'),icons:read('icons.json'),pairs,model:read('sles-model.json'),roles:read('sles-roles.json'),meta};
   fs.writeFileSync(path.join(dir,'snapshot.json'),JSON.stringify(bundle));
   fs.writeFileSync(path.join(root,'config.json'),JSON.stringify({mode,appVersion:'0.6.0'}));
-  const files=['index.html','app.js','style.css','engine.js','evidence.js','forecast.js','pwa.js','manifest.webmanifest','config.json','data/snapshot.json','assets/unknown.svg',...fs.readdirSync(path.join(root,'assets/brawlers')).filter(n=>n.endsWith('.webp')).map(n=>'assets/brawlers/'+n),...fs.readdirSync(path.join(root,'assets/modes')).filter(n=>n.endsWith('.png')).map(n=>'assets/modes/'+n),...fs.readdirSync(path.join(root,'assets/pwa')).map(n=>'assets/pwa/'+n)].map(name=>({url:'/'+name,sha256:hash(fs.readFileSync(path.join(root,name)))}));
+  const files=['index.html','app.js','style.css','engine.js','evidence.js','forecast.js','pwa.js','manifest.webmanifest','config.json','data/snapshot.json','assets/unknown.svg','assets/brand/pfi-suit.png',...fs.readdirSync(path.join(root,'assets/brawlers')).filter(n=>n.endsWith('.webp')).map(n=>'assets/brawlers/'+n),...fs.readdirSync(path.join(root,'assets/modes')).filter(n=>n.endsWith('.png')).map(n=>'assets/modes/'+n),...fs.readdirSync(path.join(root,'assets/pwa')).map(n=>'assets/pwa/'+n)].map(name=>({url:'/'+name,sha256:hash(fs.readFileSync(path.join(root,name)))}));
   const release=hash(JSON.stringify(files));const index={schema:1,release,appVersion:'0.6.0',files};
   fs.writeFileSync(path.join(root,'offline-index.json'),JSON.stringify(index));return index;
 }
