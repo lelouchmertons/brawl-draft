@@ -167,7 +167,7 @@ function drawExplore() {
 function drawDataDate() {
   const date = data.manifest.collectedAt;
   const fmt = value => new Date(value).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
-  $('dataDate').innerHTML = `${date ? `Base Planet coletada: ${esc(fmt(date))}` : 'Base local disponível'}${data.forecast?.modelTime ? `<br>Modelo Sles: ${esc(fmt(data.forecast.modelTime))}` : ''}<br>Horário de Brasília · base offline`;
+  $('dataDate').textContent = date ? `Última atualização: ${fmt(date)} (Brasília)` : 'Data de atualização indisponível';
 }
 function render() { setContext(); drawMapOptions(); drawMapMeta(); drawDraft(); drawRecommendations(); drawExplore(); drawBans(); }
 function openPicker(kind, index) {
