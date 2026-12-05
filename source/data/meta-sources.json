@@ -91,8 +91,8 @@
         "KENJI": "E",
         "BUZZ": "E",
         "SANDY": "E",
-        "LILY": "E",
         "POCO": "E",
+        "LILY": "E",
         "MORTIS": "E",
         "MEG": "E",
         "SURGE": "E",
@@ -104,9 +104,9 @@
         "BULL": "E",
         "FANG": "E",
         "PIPER": "F",
-        "BYRON": "F",
         "COLT": "F",
         "LEON": "F",
+        "BYRON": "F",
         "EDGAR": "F",
         "TICK": "F",
         "GENE": "F",
@@ -116,8 +116,8 @@
         "SHELLY": "F"
       },
       "sourceUpdatedAt": null,
-      "collectedAt": "2026-12-04T18:04:04.521Z",
-      "lastCheckedAt": "2026-12-04T18:04:04.521Z",
+      "collectedAt": "2026-12-05T18:04:20.546Z",
+      "lastCheckedAt": "2026-12-05T18:04:20.546Z",
       "status": "ok"
     },
     "sles": {
@@ -227,10 +227,10 @@
         "CHUCK": "F",
         "MR. P": "F"
       },
-      "collectedAt": "2026-12-04T18:04:04.521Z",
-      "lastCheckedAt": "2026-12-04T18:04:04.521Z",
+      "collectedAt": "2026-12-05T18:04:20.546Z",
+      "lastCheckedAt": "2026-12-05T18:04:20.546Z",
       "status": "ok"
     }
   },
-  "lastCheckedAt": "2026-12-04T18:04:04.521Z"
+  "lastCheckedAt": "2026-12-05T18:04:20.546Z"
 }
