@@ -1,55 +1,55 @@
 {
-  "collectedAt": "2026-12-08T21:25:33.072Z",
+  "collectedAt": "2026-12-10T00:09:38.047Z",
   "files": [
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/brawlers.json.gz",
       "filename": "brawlers.json",
       "lastModified": "Fri, 27 Nov 2026 01:00:07 GMT",
       "etag": "\"e70fa5ca7213b8d00edddc740ed3158c\"",
-      "checkedAt": "2026-12-08T21:25:33.072Z",
+      "checkedAt": "2026-12-10T00:09:38.047Z",
       "unchanged": true
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/pl-results.json.gz",
       "filename": "pl-results.json",
-      "lastModified": "Tue, 08 Dec 2026 19:03:39 GMT",
-      "etag": "\"1c17e34c3f94aeb3de74954ac3cd5573\""
+      "lastModified": "Wed, 09 Dec 2026 19:03:28 GMT",
+      "etag": "\"efb204cafea7767d500fbd0aa1b4fca9\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-brawlBall.json.gz",
       "filename": "draft-pairs-brawlBall.json",
-      "lastModified": "Tue, 08 Dec 2026 13:07:31 GMT",
-      "etag": "\"9954e4a9fc108fe31e379b75f99e1a72\""
+      "lastModified": "Wed, 09 Dec 2026 13:08:17 GMT",
+      "etag": "\"fb04dc31ca75fadea5ccef98a923e8cd\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-gemGrab.json.gz",
       "filename": "draft-pairs-gemGrab.json",
-      "lastModified": "Tue, 08 Dec 2026 19:08:12 GMT",
-      "etag": "\"9d07a71a6585d1a5511ca7a284dc17ca\""
+      "lastModified": "Wed, 09 Dec 2026 19:07:30 GMT",
+      "etag": "\"6f813a9b329d4cdc1b80e6d0bf8b04f3\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-bounty.json.gz",
       "filename": "draft-pairs-bounty.json",
-      "lastModified": "Tue, 08 Dec 2026 13:07:30 GMT",
-      "etag": "\"17a8d7d44d40412f8c4d41e3afb490fb\""
+      "lastModified": "Wed, 09 Dec 2026 13:08:16 GMT",
+      "etag": "\"6b3a9cf27d392c24974ce5d8059e1c67\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-heist.json.gz",
       "filename": "draft-pairs-heist.json",
-      "lastModified": "Tue, 08 Dec 2026 19:08:13 GMT",
-      "etag": "\"3fdf5f5969f6c95b630aa56f98a012c5\""
+      "lastModified": "Wed, 09 Dec 2026 19:07:30 GMT",
+      "etag": "\"b0690b0b45681e7784d427c64c002864\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-hotZone.json.gz",
       "filename": "draft-pairs-hotZone.json",
-      "lastModified": "Tue, 08 Dec 2026 19:08:14 GMT",
-      "etag": "\"ee55ec7147d35a1f56edda6999a49753\""
+      "lastModified": "Wed, 09 Dec 2026 19:07:31 GMT",
+      "etag": "\"38ec1dae955742a745f9e961d5d0631b\""
     },
     {
       "source": "https://storage.googleapis.com/brawlanalyzer-public/draft/pairs-knockout.json.gz",
       "filename": "draft-pairs-knockout.json",
-      "lastModified": "Tue, 08 Dec 2026 19:08:15 GMT",
-      "etag": "\"f8cd444d04385843b49f076dcd2067b9\""
+      "lastModified": "Wed, 09 Dec 2026 19:07:32 GMT",
+      "etag": "\"786ae91cc10b00b68f3835d9eeb209cf\""
     }
   ],
   "sles": {
