@@ -31,8 +31,8 @@
         "DRACO": "B",
         "FINX": "B",
         "LUMI": "B",
-        "MINA": "B",
         "PIERCE": "B",
+        "MINA": "B",
         "JANET": "B",
         "MOE": "B",
         "RUFFS": "B",
@@ -42,8 +42,8 @@
         "KAZE": "C",
         "LOLA": "C",
         "PEARL": "C",
-        "EVE": "C",
         "DAMIAN": "C",
+        "EVE": "C",
         "MAISIE": "C",
         "ROSA": "C",
         "CARL": "C",
@@ -54,8 +54,8 @@
         "MEEPLE": "C",
         "8-BIT": "C",
         "CHESTER": "C",
-        "GALE": "C",
         "CHARLIE": "C",
+        "GALE": "C",
         "STU": "C",
         "BUSTER": "C",
         "COLETTE": "C",
@@ -84,8 +84,8 @@
         "BIBI": "D",
         "MANDY": "D",
         "DARRYL": "D",
-        "KIT": "D",
         "RICO": "D",
+        "KIT": "D",
         "NITA": "D",
         "CORDELIUS": "D",
         "SANDY": "E",
@@ -94,8 +94,8 @@
         "NANI": "E",
         "BUZZ": "E",
         "POCO": "E",
-        "LILY": "E",
         "SURGE": "E",
+        "LILY": "E",
         "JACKY": "E",
         "MORTIS": "E",
         "BARLEY": "E",
@@ -118,8 +118,8 @@
         "SHELLY": "F"
       },
       "sourceUpdatedAt": null,
-      "collectedAt": "2026-12-18T15:48:11.298Z",
-      "lastCheckedAt": "2026-12-18T15:48:11.298Z",
+      "collectedAt": "2026-12-19T15:00:29.642Z",
+      "lastCheckedAt": "2026-12-19T15:00:29.642Z",
       "status": "ok"
     },
     "sles": {
@@ -229,10 +229,10 @@
         "CHUCK": "F",
         "MR. P": "F"
       },
-      "collectedAt": "2026-12-18T15:48:11.298Z",
-      "lastCheckedAt": "2026-12-18T15:48:11.298Z",
+      "collectedAt": "2026-12-19T15:00:29.642Z",
+      "lastCheckedAt": "2026-12-19T15:00:29.642Z",
       "status": "ok"
     }
   },
-  "lastCheckedAt": "2026-12-18T15:48:11.298Z"
+  "lastCheckedAt": "2026-12-19T15:00:29.642Z"
 }
