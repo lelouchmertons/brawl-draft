@@ -11,8 +11,8 @@
         "THUNDER FROGS": "S",
         "WENDY": "A",
         "AMBER": "A",
-        "COSMO": "A",
         "HANK": "A",
+        "COSMO": "A",
         "R-T": "A",
         "SHADE": "A",
         "STARR NOVA": "A",
@@ -29,8 +29,8 @@
         "TRUNK": "B",
         "GLOWY": "B",
         "DRACO": "B",
-        "FINX": "B",
         "LUMI": "B",
+        "FINX": "B",
         "PIERCE": "B",
         "JANET": "B",
         "MINA": "B",
@@ -40,8 +40,8 @@
         "DOUG": "B",
         "GRAY": "C",
         "KAZE": "C",
-        "LOLA": "C",
         "EVE": "C",
+        "LOLA": "C",
         "PEARL": "C",
         "DAMIAN": "C",
         "ROSA": "C",
@@ -65,7 +65,7 @@
         "SQUEAK": "C",
         "WILLOW": "C",
         "SPROUT": "C",
-        "BERRY": "D",
+        "BERRY": "C",
         "LARRY & LAWRIE": "D",
         "BELLE": "D",
         "PENNY": "D",
@@ -88,11 +88,11 @@
         "RICO": "D",
         "NITA": "D",
         "CORDELIUS": "D",
+        "SURGE": "E",
         "EMZ": "E",
         "SANDY": "E",
-        "SURGE": "E",
-        "KENJI": "E",
         "BUZZ": "E",
+        "KENJI": "E",
         "NANI": "E",
         "LILY": "E",
         "POCO": "E",
@@ -104,8 +104,8 @@
         "BROCK": "E",
         "BULL": "E",
         "COLT": "E",
-        "FANG": "E",
         "GROM": "E",
+        "FANG": "F",
         "GENE": "F",
         "LEON": "F",
         "EDGAR": "F",
@@ -118,8 +118,8 @@
         "SHELLY": "F"
       },
       "sourceUpdatedAt": null,
-      "collectedAt": "2026-12-24T16:33:31.515Z",
-      "lastCheckedAt": "2026-12-24T16:33:31.515Z",
+      "collectedAt": "2026-12-25T16:38:41.189Z",
+      "lastCheckedAt": "2026-12-25T16:38:41.189Z",
       "status": "ok"
     },
     "sles": {
@@ -229,10 +229,10 @@
         "CHUCK": "F",
         "MR. P": "F"
       },
-      "collectedAt": "2026-12-24T16:33:31.515Z",
-      "lastCheckedAt": "2026-12-24T16:33:31.515Z",
+      "collectedAt": "2026-12-25T16:38:41.189Z",
+      "lastCheckedAt": "2026-12-25T16:38:41.189Z",
       "status": "ok"
     }
   },
-  "lastCheckedAt": "2026-12-24T16:33:31.515Z"
+  "lastCheckedAt": "2026-12-25T16:38:41.189Z"
 }
